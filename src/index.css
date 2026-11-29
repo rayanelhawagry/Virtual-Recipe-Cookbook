@@ -13,6 +13,6 @@ img {
     display: block;
 }
 
-@utility category-navlink {
-    @apply p-3 rounded-base text-black text-lg shadow-md/20 font-medium bg-[#FFE17B] hover:bg-[#F2CE4F] duration-300;
+@utility category-btn {
+    @apply p-3 rounded-base text-black text-lg shadow-md/20 font-medium bg-[#FFE17B] hover:bg-[#F2CE4F] duration-300 cursor-pointer;
 }
