@@ -1,24 +1,6 @@
-import React, { useState } from 'react'
 import { NavLink } from 'react-router-dom'
-import { getAllMeals, getMealsByCategory } from '../Services/MealsServices'
 
 export default function Categories() {
-    const [mealsList, setMealsList] = useState(null)
-
-    async function clickMeals(e) {
-        let currentCategory = e.target.textContent
-        if (currentCategory === 'All') {
-            let data = await getAllMeals()
-            setMealsList(data.meals)
-        } else {
-            let data = await getMealsByCategory(currentCategory)
-            setMealsList(data.meals)
-        }
-
-        console.log(mealsList);
-    }
-
-
     return (
         <>
             <div>
