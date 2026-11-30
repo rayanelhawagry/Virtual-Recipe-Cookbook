@@ -8,7 +8,7 @@ export default function Footer() {
                 <div className="container w-[90%] m-auto flex justify-between">
                     <div className="flex gap-2 items-center">
                         <div>
-                            <img width={60} height={60} src={logo} alt="Logo" />
+                            <img className='w-[35px] h-[35px]' src={logo} alt="Logo" />
                         </div>
                         <h1 className='text-[#606C5D] text-lg font-semibold mt-1'>FINDTOEAT</h1>
                     </div>
