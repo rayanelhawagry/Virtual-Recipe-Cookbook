@@ -17,6 +17,10 @@ img {
     @apply p-3 rounded-base text-black text-lg shadow-md/20 font-medium bg-[#FFE17B] hover:bg-[#F2CE4F] duration-300 cursor-pointer;
 }
 
+@utility viewRecipe-btn {
+    @apply p-3 rounded-base text-black text-sm shadow-md/20 font-medium bg-[#FFE17B] hover:bg-[#F2CE4F] duration-300 cursor-pointer my-3;
+}
+
 @utility meals-cards {
     @apply my-8 container w-[90%] m-auto grid sm:grid-cols-1 md:grid-cols-2 lg:grid-cols-3 xl:grid-cols-4 gap-6;
 }
