@@ -33,7 +33,7 @@ export default function Home() {
             <Cover />
             <SearchBar />
             <Categories setCurrentCategory={setCurrentCategory} />
-            <MealsCards />
+            <MealsCards mealsList={mealsList} />
         </>
     )
 }
