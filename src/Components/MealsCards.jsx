@@ -5,12 +5,12 @@ export default function MealsCards({ mealsList }) {
         <>
             <div className="meals-cards">
                 {mealsList.map(card =>
-                    <div className='shadow-lg/20 flex flex-col justify-center items-center my-2' key={card.idMeal}>
+                    <div className='shadow-lg/20 flex flex-col justify-center items-center my-2 border-2 border-[#F2CE4F]' key={card.idMeal}>
                         <div>
-                            <img src={card.strMealThumb} alt={card.strCountry} />
+                            <img src={card.strMealThumb} alt="" />
                         </div>
-                        <div className='p-3'>
-                            <h2 className='text-[#363636] font-bold text-center text-xl'>{card.strMeal}</h2>
+                        <div className='p-3 flex flex-col justify-center items-center'>
+                            <h2 className='text-[#363636] font-bold text-center text-xl'>{card.strMeal.split(" ", 2).join(" ")}</h2>
                             <button className='viewRecipe-btn'>View Recipe</button>
                         </div>
                     </div>)}
