@@ -6,7 +6,7 @@ export default function Categories({ setCurrentCategory }) {
             <div>
                 <h1 className='text-[#363636] font-bold text-center text-3xl'>Categories</h1>
                 <ul className='w-[90%] m-auto flex gap-6 flex-wrap my-8 justify-center'>
-                    <li><button className='category-btn' onClick={() => setCurrentCategory('')}>All</button></li>
+                    <li><button className='category-btn' onClick={() => setCurrentCategory('All')}>All</button></li>
                     <li><button className='category-btn' onClick={() => setCurrentCategory('Beef')}>Beef</button></li>
                     <li><button className='category-btn' onClick={() => setCurrentCategory('Breakfast')}>Breakfast</button></li>
                     <li><button className='category-btn' onClick={() => setCurrentCategory('Chicken')}>Chicken</button></li>
